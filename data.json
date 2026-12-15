@@ -4,21 +4,22 @@
       "brandName": "网络韧性",
       "brandSub": "交通系统韧性研究",
       "navHome": "首页",
-      "navResearch": "研究方向",
       "navTeam": "团队成员",
+      "navResearch": "研究方向",
+      "navProjects": "科研课题",
+      "navPubs": "研究成果",
+      "navSharing": "科研分享",
+      "navPartners": "合作机构",
+      "navJoin": "加入我们",
       "heroKicker": "交通系统韧性与可靠性研究",
       "heroTitle": "网络韧性",
       "heroSub": "聚焦极端气候与强干扰下的交通系统",
       "heroLede": "专注交通系统韧性与可靠性研究，融合复杂网络建模、大数据挖掘与深度学习，探索极端气候与强干扰下的交通网络演化机理与应急保障策略。",
       "aboutKicker": "关于团队",
       "aboutTitle": "团队简介",
-      "recentKicker": "近期论文",
-      "recentTitle": "近期发布",
-      "recentSub": "最新研究成果",
-      "navPubs": "研究成果",
-      "pubKicker": "成果汇编",
-      "pubTitle": "研究成果",
-      "pubSub": "论文解读与科研动态",
+      "recentKicker": "研究成果",
+      "recentTitle": "代表性论文",
+      "recentSub": "团队负责人公开的代表性期刊论文",
       "contactKicker": "联系方式",
       "contactTitle": "联系我们",
       "mailLabel": "电子邮箱",
@@ -27,47 +28,176 @@
       "researchSub": "韧性 · 可靠性 · 运营 · 数据 · 应急",
       "teamKicker": "团队概览",
       "teamTitle": "团队成员",
-      "teamSub": "本课题组成员",
+      "teamSub": "导师 · 在读研究生 · 毕业研究生",
+      "tabLeader": "导师",
+      "tabCurrent": "在读研究生",
+      "tabGrad": "毕业研究生",
+      "lblTitle": "职称",
+      "lblGrade": "年级",
+      "lblMajor": "专业",
+      "lblUndergrad": "本科院校",
+      "lblResearch": "研究方向",
+      "lblJoin": "加入时间",
+      "lblHometown": "家乡",
+      "lblHobbies": "兴趣爱好",
+      "lblEmail": "邮箱",
+      "lblBio": "个人简介",
+      "lblEdu": "教育经历",
+      "lblWork": "工作经历",
+      "lblAch": "代表性成果",
+      "lblPapers": "代表性论文",
+      "lblDest": "毕业去向",
+      "lblMessage": "毕业寄语",
+      "lblYear": "毕业年份",
+      "lblDegree": "学位",
+      "lblLinks": "学术主页",
+      "gradEmpty": "信息整理中",
+      "projKicker": "科研项目",
+      "projTitle": "科研课题",
+      "projSub": "主持的科研项目与人才计划",
+      "projEmpty": "课题信息整理中。",
+      "pubKicker": "论文 · 专利",
+      "pubTitle": "研究成果",
+      "pubSub": "论文与专利",
+      "tabPapers": "学术论文",
+      "tabPatents": "发明专利",
+      "patentEmpty": "专利清单整理中。",
+      "shareKicker": "成果与分享",
+      "shareTitle": "科研分享",
+      "shareSub": "团队成果与他山之石",
+      "tabTeamOut": "团队成果",
+      "tabStone": "他山之石",
+      "shareEmpty": "内容整理中。",
+      "partKicker": "全球合作网络",
+      "partTitle": "合作机构",
+      "partSub": "国际合作、访学交流与学术网络",
+      "visit": "访问机构网站",
+      "partNote": "更多合作机构与机构 Logo 持续更新中，欢迎同行交流合作。",
+      "joinKicker": "招生与合作",
+      "joinTitle": "加入我们",
+      "joinSub": "欢迎交通工程、数学、计算机、统计等背景的同学加入",
+      "addrLabel": "课题组地址",
+      "mapBtn": "在地图中查看",
+      "qrTitle": "微信公众号",
+      "qrHint": "扫描二维码关注课题组公众号",
+      "qrMissing": "公众号二维码待添加",
+      "qrMissingHint": "将二维码图片保存为 assets/qrcode.jpg 后自动显示",
+      "joinMailLabel": "招生与合作咨询邮箱",
       "footerBrand": "网络韧性",
-      "btnEdit": "编辑",
-      "footerNote": "网络韧性团队 © 2026"
+      "footerNote": "昆明理工大学交通工程学院 · 网络韧性课题组",
+      "hlKicker": "研究特色",
+      "hlTitle": "面向真实交通系统的韧性科学",
+      "homeMoreResearch": "查看全部研究方向",
+      "homeMorePubs": "查看全部论文与专利",
+      "ctaTitle": "欢迎加入网络韧性课题组",
+      "ctaText": "欢迎交通工程、数学、计算机、统计等背景的同学加入，一起做可落地的交通网络研究。",
+      "ctaBtn": "了解加入方式",
+      "qrAlt": "课题组微信公众号二维码",
+      "patentListTitle": "代表性发明专利",
+      "srcOriginal": "原文链接",
+      "srcWechat": "公众号推文"
     },
     "en": {
       "brandName": "Network Resilience",
-      "brandSub": "NETWORK RESILIENCE",
+      "brandSub": "TRANSPORT RESILIENCE",
       "navHome": "Home",
-      "navResearch": "Research",
       "navTeam": "Team",
+      "navResearch": "Research",
+      "navProjects": "Projects",
+      "navPubs": "Publications",
+      "navSharing": "Sharing",
+      "navPartners": "Partners",
+      "navJoin": "Join Us",
       "heroKicker": "Transportation System Resilience & Reliability",
       "heroTitle": "Network Resilience",
-      "heroSub": "TRANSPORTATION NETWORK RESILIENCE",
+      "heroSub": "Transportation networks under extreme climate and severe disruptions",
       "heroLede": "An academic space for transportation system resilience and reliability, combining complex network modeling, big-data mining and deep learning to study network evolution and emergency response under extreme climate and severe disruptions.",
       "aboutKicker": "About the Team",
       "aboutTitle": "About the Team",
-      "recentKicker": "Recent Publications",
-      "recentTitle": "Recent Publications",
-      "recentSub": "Latest research outputs",
-      "navPubs": "Publications",
-      "pubKicker": "Research Outputs",
-      "pubTitle": "Research Outputs",
-      "pubSub": "Paper reviews and research updates",
+      "recentKicker": "Publications",
+      "recentTitle": "Selected Publications",
+      "recentSub": "Representative journal papers listed by the group leader",
       "contactKicker": "Contact",
       "contactTitle": "Contact Us",
       "mailLabel": "Email",
-      "researchKicker": "Research Direction",
-      "researchTitle": "Research Direction",
+      "researchKicker": "Research Directions",
+      "researchTitle": "Research Directions",
       "researchSub": "Resilience · Reliability · Operations · Data · Emergency",
-      "teamKicker": "Team Members",
+      "teamKicker": "Our Team",
       "teamTitle": "Team Members",
-      "teamSub": "People of the Group",
+      "teamSub": "Principal Investigator · Current Students · Alumni",
+      "tabLeader": "Group Leader",
+      "tabCurrent": "Current Members",
+      "tabGrad": "Graduate Masters",
+      "lblTitle": "Title",
+      "lblGrade": "Cohort",
+      "lblMajor": "Major",
+      "lblUndergrad": "B.Sc. Institution",
+      "lblResearch": "Research Interests",
+      "lblJoin": "Joined",
+      "lblHometown": "Hometown",
+      "lblHobbies": "Interests",
+      "lblEmail": "Email",
+      "lblBio": "Biography",
+      "lblEdu": "Education",
+      "lblWork": "Experience",
+      "lblAch": "Selected Achievements",
+      "lblPapers": "Selected Publications",
+      "lblDest": "Current Position",
+      "lblMessage": "Message",
+      "lblYear": "Graduation Year",
+      "lblDegree": "Degree",
+      "lblLinks": "Profiles",
+      "gradEmpty": "Information being updated.",
+      "projKicker": "Research Projects",
+      "projTitle": "Funded Projects",
+      "projSub": "Research grants and talent programs led by the group",
+      "projEmpty": "Project information is being updated.",
+      "pubKicker": "Papers & Patents",
+      "pubTitle": "Publications & Patents",
+      "pubSub": "Papers and invention patents",
+      "tabPapers": "Papers",
+      "tabPatents": "Patents",
+      "patentEmpty": "The patent list is being compiled.",
+      "shareKicker": "Outputs & Insights",
+      "shareTitle": "Research Sharing",
+      "shareSub": "Group outputs and insights from peers",
+      "tabTeamOut": "Group Outputs",
+      "tabStone": "Inspirations",
+      "shareEmpty": "Content is being updated.",
+      "partKicker": "Global Collaboration Network",
+      "partTitle": "Global Collaboration Network",
+      "partSub": "International partnerships, visits and academic networks",
+      "visit": "Visit website",
+      "partNote": "More partner institutions and logos will be added. Collaboration enquiries are welcome.",
+      "joinKicker": "Join Us",
+      "joinTitle": "Join Our Group",
+      "joinSub": "We welcome students from transportation, mathematics, computer science, statistics and related fields",
+      "addrLabel": "Group Address",
+      "mapBtn": "View on Map",
+      "qrTitle": "WeChat Official Account",
+      "qrHint": "Scan the QR code to follow our official account",
+      "qrMissing": "QR code to be added",
+      "qrMissingHint": "Save the QR image as assets/qrcode.jpg and it will appear automatically",
+      "joinMailLabel": "Admission & collaboration enquiries",
       "footerBrand": "Network Resilience",
-      "btnEdit": "Edit",
-      "footerNote": "Network Resilience Team © 2026"
+      "footerNote": "Faculty of Transportation Engineering, KUST · Network Resilience Group",
+      "hlKicker": "Our Strengths",
+      "hlTitle": "Resilience science for real transport systems",
+      "homeMoreResearch": "View all research directions",
+      "homeMorePubs": "View all papers and patents",
+      "ctaTitle": "Join the Network Resilience Group",
+      "ctaText": "We welcome students from transportation, mathematics, computer science, statistics and related fields.",
+      "ctaBtn": "See how to join",
+      "qrAlt": "QR code of the group WeChat official account",
+      "patentListTitle": "Representative invention patents",
+      "srcOriginal": "Original paper",
+      "srcWechat": "WeChat post"
     }
   },
   "about": {
-    "zh": "这里是一个专注于交通系统韧性与可靠性研究的学术空间。我们立足于现代交通系统面临的安全与可持续挑战，致力于探究极端气候与强干扰事件下的交通网络演化机理与应急保障策略。建设本网站的目的，不仅是为了展示团队主持欧盟“玛丽·居里学者”项目、国家自然科学基金等前沿课题的研究进展，更是希望搭建一个开放的知识共享平台。在这里，我们将系统分享自身的最新学术成果，同时也会持续追踪并分享相关领域内的突破性新发现与优秀科研成果，期望能借此与同行学者及感兴趣的读者共同探讨交通系统发展的新理论与新技术。在研究范式上，我们高度重视“交通+数据科学”的深度交叉融合，广泛运用复杂网络建模、大数据挖掘以及深度学习等前沿技术解决实际工程问题。因此，我们不仅欢迎交通工程专业的同学，也极其期待数学、计算机科学、统计学等理工科背景的英才加入。扎实的建模计算能力与数据分析基础，是团队不断突破创新的核心驱动力。多学科的碰撞不仅能为交通韧性研究注入新活力，也有助于我们在浩瀚的科研文献中敏锐捕捉更多有价值的交叉领域新发现。团队始终致力于营造开放、包容且充满活力的学术环境。导师年轻有为，秉持扁平化的管理与指导理念，内部沟通顺畅且毫无距离感，无论是学术探讨还是进度交流，大家都能在轻松的氛围中大胆表达想法、共同攻克难题。在人才培养方面，我们不仅注重通过前沿科研项目锤炼学生数据分析与网络建模的硬核技能，更依托广泛的国际合作关系，为成员提供丰富的海外交流与深造读博资源。我们真诚期待那些愿意扎实积累、渴望真正成长的同学加入，与我们一同在这个平台上分享新知、交流思想，在交通系统韧性领域探索未知、创造价值。",
-    "en": "This is an academic space dedicated to the study of transportation system resilience and reliability. Grounded in the safety and sustainability challenges facing modern transportation systems, we focus on understanding the evolution mechanisms of transportation networks and developing emergency response strategies under extreme climate conditions and severe disruptions. The purpose of establishing this website is not only to showcase research progress from our team's leading projects—including the European Union's Marie Skłodowska-Curie Actions and the National Natural Science Foundation of China—but also to build an open platform for knowledge sharing. Here, we systematically share our latest academic achievements while continuously tracking and disseminating groundbreaking discoveries and outstanding research outcomes from related fields, aiming to engage fellow scholars and interested readers in exploring new theories and technologies for transportation system development. In terms of research methodology, we place strong emphasis on the deep integration of transportation and data science, leveraging complex network modeling, big-data mining, and deep learning to address real-world engineering challenges. Therefore, we warmly welcome students majoring in transportation engineering, as well as talented individuals with backgrounds in mathematics, computer science, statistics, and other STEM disciplines. Solid skills in modeling, computation, and data analysis serve as the core driving force behind our team's continuous innovation. Interdisciplinary collaboration not only infuses fresh vitality into resilience research but also enables us to keenly identify valuable cross-disciplinary breakthroughs within the vast scientific literature. Our team is committed to fostering an open, inclusive, and dynamic academic environment. Our mentors are young and accomplished, embracing a flat management and mentoring philosophy that ensures smooth, barrier-free communication. Whether discussing academic ideas or project progress, everyone feels comfortable expressing thoughts freely and working together to overcome challenges in a relaxed atmosphere. In talent development, we emphasize not only honing students' core competencies in data analysis and network modeling through cutting-edge research projects, but also providing abundant opportunities for overseas exchange and doctoral studies through extensive international collaborations. We sincerely invite those who are willing to work diligently and aspire to genuine growth to join us—share knowledge, exchange ideas, explore the unknown, and create value together in the field of transportation system resilience."
+    "zh": "网络韧性课题组依托昆明理工大学交通工程学院，围绕极端天气、灾害冲击与日常扰动下的交通系统性能演化开展研究，揭示交通网络的脆弱性传播、功能退化与恢复机制，发展可计算、可优化的韧性评估与保障方法。",
+    "en": "The Network Resilience Group at the Faculty of Transportation Engineering, Kunming University of Science and Technology, studies how transport systems perform, degrade and recover under extreme weather, disasters and routine disruptions. We reveal vulnerability propagation and recovery mechanisms, and develop computable, optimization-based methods for resilience assessment and enhancement."
   },
   "chips": {
     "zh": [
@@ -152,166 +282,974 @@
     "zh": "围绕 <b>交通系统韧性与可靠性</b>，团队覆盖韧性评估、运营管理、数据挖掘、灾害应急与社会可持续五个方向，并延伸至极端气候、地质灾害与节假日峰值等典型场景。",
     "en": "Centered on <b>transportation resilience and reliability</b>, the team covers resilience assessment, operation management, data mining, disaster emergency management and social sustainability, extending to extreme climate, geohazard and holiday-peak scenarios."
   },
-  "members": [
+  "team": {
+    "leader": [
+      {
+        "photo": "assets/team/leader_刘杰.jpg",
+        "name": {
+          "zh": "刘杰",
+          "en": "Jie Liu"
+        },
+        "title": {
+          "zh": "副教授 · 硕士生导师",
+          "en": "Associate Professor · Master's Supervisor"
+        },
+        "emails": [
+          "jieliu@kust.edu.cn",
+          "liu_jie521188@163.com"
+        ],
+        "bio": {
+          "zh": "刘杰，博士，昆明理工大学副教授、硕士生导师，剑桥大学博士后、圣埃德蒙德学院研究员，欧盟“玛丽·居里学者”，云南省“兴滇英才”入选者。主要从事交通韧性与可靠性、交通大数据与人工智能、灾害应急管理等研究。主持欧盟玛丽·居里学者项目、国家自然科学基金青年科学基金项目（C类）及云南省人才、青年、面上等课题；发表学术论文40余篇，其中SCI/SSCI论文20余篇，获授权国家发明专利多项。诚挚期待与相关领域的专家、学者及同学开展交流与合作。",
+          "en": "Dr. Jie Liu is an Associate Professor and Master’s Supervisor at Kunming University of Science and Technology, a Postdoctoral Research Fellow at the University of Cambridge, a Senior Research Associate at St Edmund’s College, and a Marie Skłodowska-Curie Fellow. His research focuses on transport resilience and reliability, transport big data and AI, and disaster emergency management. He leads MSCA, NSFC Young Scientists Fund (Category C) and Yunnan provincial projects. He has published more than 40 papers, including over 20 SCI/SSCI articles, and holds multiple granted invention patents. He welcomes collaboration with scholars and students in related fields."
+        },
+        "edu": {
+          "zh": [
+            "西南交通大学，2012-2016 (本科)",
+            "西南交通大学，2016-2021 (博士)",
+            "美国马里兰大学，2019-2021 (博士)"
+          ],
+          "en": [
+            "Southwest Jiaotong University, 2012–2016 (B.Eng.)",
+            "Southwest Jiaotong University, 2016–2021 (Ph.D.)",
+            "University of Maryland, USA, 2019–2021 (Ph.D. joint training)"
+          ]
+        },
+        "work": {
+          "zh": [
+            "2022.01年至今：昆明理工大学，交通工程学院",
+            "2024.01-2027.01：剑桥大学，工学院，博士后（玛丽居里学者）",
+            "2025.03-2027.01：剑桥大学圣埃德蒙德学院，博士后高级研究员",
+            "2025.04-2025.07：AtkinsRéalis (英国公司)，项目顾问",
+            "2026.05-2026.08：代尔夫特理工大学，访问学者。"
+          ],
+          "en": [
+            "Jan 2022–present: Faculty of Transportation Engineering, Kunming University of Science and Technology",
+            "Jan 2024–Jan 2027: Postdoctoral Research Fellow (Marie Skłodowska-Curie Fellow), Department of Engineering, University of Cambridge",
+            "Mar 2025–Jan 2027: Senior Research Associate, St Edmund's College, University of Cambridge",
+            "Apr 2025–Jul 2025: Project Consultant, AtkinsRéalis, United Kingdom",
+            "May 2026–Aug 2026: Visiting Scholar, Delft University of Technology"
+          ]
+        },
+        "links": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/profile/Jie-Liu-70"
+          },
+          {
+            "label": "Google Scholar",
+            "url": "https://scholar.google.com.hk/citations?user=xB_S2uUAAAAJ&hl=zh-CN"
+          }
+        ]
+      }
+    ],
+    "current": [
+      {
+        "photo": "assets/team/current_王秋.jpg",
+        "name": {
+          "zh": "王秋",
+          "en": "Qiu Wang"
+        },
+        "grade": {
+          "zh": "2024级",
+          "en": "2024 Cohort"
+        },
+        "major": {
+          "zh": "道路交通运输",
+          "en": "Road Transportation"
+        },
+        "undergrad": {
+          "zh": "青岛理工大学 交通运输专业",
+          "en": "Qingdao University of Technology, Transportation"
+        },
+        "research": {
+          "zh": "地铁公交复合交通网络流动性评估",
+          "en": "Mobility evaluation of integrated metro–bus transit networks"
+        },
+        "join": {
+          "zh": "2024年9月",
+          "en": "Sep 2024"
+        },
+        "hometown": {
+          "zh": "云南昭通",
+          "en": "Zhaotong, Yunnan"
+        },
+        "hobbies": {
+          "zh": "阅读",
+          "en": "Reading"
+        },
+        "email": "2398563973@qq.com",
+        "bio": {
+          "zh": "本科毕业于青岛理工大学交通运输专业，现为昆明理工大学道路交通运输专业硕士研究生。主要研究方向为地铁公交复合交通网络流动性评估，关注复杂网络理论在交通系统可靠性分析中的应用。在闲暇之余，喜欢阅读。",
+          "en": "I received my bachelor’s degree in Transportation from Qingdao University of Technology. Currently, I am a master’s student majoring in Road Transportation at Kunming University of Science and Technology. My research focuses on the mobility evaluation of integrated metro and bus transit networks, with an emphasis on the application of complex network theory to reliability analysis of transportation systems. In my spare time, I enjoy reading."
+        },
+        "achievements": []
+      },
+      {
+        "photo": "assets/team/current_刘芝宇.jpg",
+        "name": {
+          "zh": "刘芝宇",
+          "en": "Zhiyu Liu"
+        },
+        "grade": {
+          "zh": "2024级",
+          "en": "2024 Cohort"
+        },
+        "major": {
+          "zh": "交通运输规划与管理",
+          "en": "Transportation Planning and Management"
+        },
+        "undergrad": {
+          "zh": "吉林大学 交通运输（规划与管理）专业",
+          "en": "Jilin University, Transportation (Planning and Management)"
+        },
+        "research": {
+          "zh": "城市多模式交通网络洪涝脆弱性评估与跨模式补偿",
+          "en": "Flood vulnerability assessment and cross-modal substitution in urban multimodal transport networks"
+        },
+        "join": {
+          "zh": "2024年7月",
+          "en": "Jul 2024"
+        },
+        "hometown": {
+          "zh": "广西柳州",
+          "en": "Liuzhou, Guangxi"
+        },
+        "hobbies": {
+          "zh": "羽毛球、健身、日语学习、视频剪辑与内容创作",
+          "en": "Badminton, fitness, Japanese learning, video editing and content creation"
+        },
+        "email": "liu-zy.work@foxmail.com",
+        "bio": {
+          "zh": "本科毕业于吉林大学交通运输规划与管理专业，现为昆明理工大学交通运输规划与管理专业硕士研究生，具备交通规划、运输组织、物流工程及数据分析基础。曾在中铁工程设计咨询集团线站院运经所参与铁路建设方案研究和城市轨道交通需求预测，熟悉基础资料核查、运量分析、交通模型构建及成果编制流程。具备Python、QGIS、TransCAD、VISSIM等工具应用能力，能够开展多源数据处理、交通网络建模、空间分析和成果可视化。参与多项科研与竞赛项目，具有团队任务拆解、节点推进、论文及技术材料统稿经验。工作中注重数据口径、过程复核和成果交付，学习适应能力较强，能够耐心处理复杂、重复且需要持续核查的任务",
+          "en": "I graduated with a bachelor's degree in Transportation Planning and Management from Jilin University and am currently a master's student in the same field at Kunming University of Science and Technology. I have a foundation in traffic planning, transportation organization, logistics engineering, and data analysis. I have worked at the China Railway Engineering Design & Consulting Group, Line and Station Institute of Operations Economics, participating in railway construction scheme research and urban rail transit demand forecasting. I am familiar with basic data verification, traffic volume analysis, traffic model building, and report preparation processes. I am skilled in tools like Python, QGIS, TransCAD, and VISSIM, and can handle multi-source data processing, traffic network modeling, spatial analysis, and result visualization. I’ve been involved in multiple research and competition projects, with experience in breaking down team tasks, pushing project nodes, and drafting papers and technical materials. In my work, I focus on data accuracy, process review, and deliverables, and I adapt quickly to new situations, capable of patiently handling complex, repetitive tasks that require continuous verification."
+        },
+        "achievements": [
+          {
+            "zh": "Unimodal Robustness and Cross-Modal Substitution in Urban Transport Networks under Flood Disruption. (2026) 英文期刊在投（PartA）",
+            "en": "Unimodal Robustness and Cross-Modal Substitution in Urban Transport Networks under Flood Disruption (2026), manuscript under review, Transportation Research Part A."
+          },
+          {
+            "zh": "基于多源数据融合与强化学习的低空湍流监测及最优航路规划研究｜全国数学建模研赛 团队队长（国家二等奖 前9%）2025.12",
+            "en": "Low-altitude turbulence monitoring and optimal route planning based on multi-source data fusion and reinforcement learning | National Graduate Mathematical Modeling Competition, Team Leader, National Second Prize (top 9%), Dec 2025."
+          }
+        ]
+      },
+      {
+        "photo": "assets/team/current_李周宇.jpg",
+        "name": {
+          "zh": "李周宇",
+          "en": "Zhouyu Li"
+        },
+        "grade": {
+          "zh": "2024级",
+          "en": "2024 Cohort"
+        },
+        "major": {
+          "zh": "交通信息工程及控制",
+          "en": "Traffic Information Engineering and Control"
+        },
+        "undergrad": {
+          "zh": "河南工业大学 交通工程",
+          "en": "Henan University of Technology, Traffic Engineering"
+        },
+        "research": {
+          "zh": "交通韧性，可达性",
+          "en": "Transportation resilience and accessibility"
+        },
+        "join": {
+          "zh": "2024年5月",
+          "en": "May 2024"
+        },
+        "hometown": {
+          "zh": "湖南湘西",
+          "en": "Xiangxi, Hunan"
+        },
+        "hobbies": {
+          "zh": "排球",
+          "en": "Volleyball"
+        },
+        "email": "2115676301@qq.com",
+        "bio": {
+          "zh": "本科毕业于 河南工业大学交通工程专业，现为昆明理工大学交通信息工程及控制硕士研究生。主要研究方向为交通韧性、洪水可达性。在闲暇之余，喜欢打排球。",
+          "en": "I graduated from Henan University of Technology with a bachelor’s degree in Traffic Engineering. I am now a postgraduate student majoring in Traffic Information Engineering and Control at Kunming University of Science and Technology. My main research interests are transportation resilience and flood accessibility. In my spare time, I enjoy playing volleyball."
+        },
+        "achievements": [
+          {
+            "zh": "韧性视角下城轨交通关键车站识别与恢复顺序优化，北京交通大学学报，2026.02.",
+            "en": "Identification of critical metro stations and optimization of recovery order from a resilience perspective, Journal of Beijing Jiaotong University, 2026.02."
+          },
+          {
+            "zh": "Incremental Flood-Related Transport Passability Loss under Climate Change in England: Spatial Patterns, Deprivation Gradients,and Modal Components, TRB Annual Meeting, 2026.09.",
+            "en": "Incremental Flood-Related Transport Passability Loss under Climate Change in England: Spatial Patterns, Deprivation Gradients,and Modal Components, TRB Annual Meeting, 2026.09."
+          }
+        ]
+      },
+      {
+        "photo": "assets/team/current_高彦丹.jpg",
+        "name": {
+          "zh": "高彦丹",
+          "en": "Yandan Gao"
+        },
+        "grade": {
+          "zh": "2025级",
+          "en": "2025 Cohort"
+        },
+        "major": {
+          "zh": "轨道交通运输",
+          "en": "Rail Transit Transportation"
+        },
+        "undergrad": {
+          "zh": "昆明理工大学交通运输专业",
+          "en": "Kunming University of Science and Technology, Transportation"
+        },
+        "research": {
+          "zh": "港口网络洪水脆弱性研究",
+          "en": "Flood vulnerability of port networks"
+        },
+        "join": {
+          "zh": "2025年9月",
+          "en": "Sep 2025"
+        },
+        "hometown": {
+          "zh": "云南昭通",
+          "en": "Zhaotong, Yunnan"
+        },
+        "hobbies": {
+          "zh": "品鉴美食 游泳",
+          "en": "Food tasting and swimming"
+        },
+        "email": "18869547864@163.com",
+        "bio": {
+          "zh": "本科毕业于昆明理工大学交通运输专业，现为该校交通运输专业硕士研究生。主要研究方向为港口网络洪水脆弱性，关注复杂网络理论与灾害风险评估在港口运输系统中的应用。闲暇之余喜欢品鉴美食和游泳。",
+          "en": "I graduated with a bachelor's degree in Transportation from Kunming University of Science and Technology and am currently a master's student in Transportation at the same university. My research focuses on the flood vulnerability of port networks, with a particular interest in applying complex network theory and disaster risk assessment to port transportation systems. In my spare time, I enjoy tasting fine food and swimming."
+        },
+        "achievements": []
+      },
+      {
+        "photo": "assets/team/current_张宇航.jpg",
+        "name": {
+          "zh": "张宇航",
+          "en": "Chandler Zhang"
+        },
+        "grade": {
+          "zh": "2025级",
+          "en": "2025 Cohort"
+        },
+        "major": {
+          "zh": "交通运输工程-交通信息工程及控制（082302）",
+          "en": "Traffic Information Engineering and Control"
+        },
+        "undergrad": {
+          "zh": "昆明理工大学交通运输专业",
+          "en": "Kunming University of Science and Technology, Transportation"
+        },
+        "research": {
+          "zh": "灾害韧性、灾害经济学",
+          "en": "Disaster resilience and disaster economics"
+        },
+        "join": {
+          "zh": "2025年9月",
+          "en": "Sep 2025"
+        },
+        "hometown": {
+          "zh": "云南省昆明市嵩明县",
+          "en": "Songming, Kunming, Yunnan"
+        },
+        "hobbies": {
+          "zh": "骑公路车、打瓦、打篮球、乐器",
+          "en": "Road cycling, basketball, music and gaming"
+        },
+        "email": "1719070882@qq.com",
+        "bio": {
+          "zh": "本科毕业于 昆明理工大学交通工程学院交通运输专业，现为昆明理工大学交通工程学院交通信息工程及控制专业硕士研究生。主要研究方向为灾害韧性、灾害经济学、交能融合，关注灾害风险建模以及灾害情形下交通系统可靠性分析。在闲暇之余，喜欢骑公路车，参加过多项比赛；喜欢做菜研究美食。",
+          "en": "I received my Bachelor’s degree in Transportation Engineering from the Faculty of Transportation Engineering, Kunming University of Science and Technology. Currently, I am a master’s student majoring in Traffic Information Engineering and Control at the same faculty. My research interests cover disaster resilience, disaster economics and transport-energy integration. I focus on disaster risk modelling and reliability analysis of transportation systems under hazardous scenarios. In my spare time, I enjoy road cycling and have participated in multiple competitions. I also love cooking and exploring gourmet food."
+        },
+        "achievements": [
+          {
+            "zh": "Beyond Average Association: Income Inequality and Disaster Mortality across Disaster-Pressure States,TRB,2026",
+            "en": "Beyond Average Association: Income Inequality and Disaster Mortality across Disaster-Pressure States,TRB,2026"
+          }
+        ]
+      },
+      {
+        "photo": "assets/team/current_王彩娟.jpg",
+        "name": {
+          "zh": "王彩娟",
+          "en": "Caijuan Wang"
+        },
+        "grade": {
+          "zh": "2026级",
+          "en": "2026 Cohort"
+        },
+        "major": {
+          "zh": "交通运输",
+          "en": "Transportation"
+        },
+        "undergrad": {
+          "zh": "西南林业大学 交通运输专业",
+          "en": "Southwest Forestry University, Transportation"
+        },
+        "research": {
+          "zh": "交通网络韧性",
+          "en": "Transportation network resilience"
+        },
+        "join": {
+          "zh": "2026年9月",
+          "en": "Sep 2026"
+        },
+        "hometown": {
+          "zh": "云南大理",
+          "en": "Dali, Yunnan"
+        },
+        "hobbies": {
+          "zh": "唱歌、旅游",
+          "en": "Singing and travelling"
+        },
+        "email": "2437937284@qq.com",
+        "bio": {
+          "zh": "本科毕业于西南林业大学交通运输专业，现为昆明理工大学交通运输专业硕士研究生。主要研究方向为交通网络韧性，关注复杂网络理论在交通系统可靠性分析中的应用。在闲暇之余，喜欢旅游和唱歌。",
+          "en": "She graduated from Southwest Forestry University with a bachelor's degree in Transportation, and is currently a master's student majoring in Transportation at Kunming University of Science and Technology. Her main research interest lies in transportation network resilience, focusing on the application of complex network theory to the reliability analysis of transportation systems. In her spare time, she enjoys traveling and singing."
+        },
+        "achievements": []
+      },
+      {
+        "photo": "assets/team/current_辛畅恬.jpg",
+        "name": {
+          "zh": "辛畅恬",
+          "en": "Changtian Xin"
+        },
+        "grade": {
+          "zh": "2026级",
+          "en": "2026 Cohort"
+        },
+        "major": {
+          "zh": "交通运输",
+          "en": "Transportation"
+        },
+        "undergrad": {
+          "zh": "昆明理工大学物流工程专业",
+          "en": "Kunming University of Science and Technology, Logistics Engineering"
+        },
+        "research": {
+          "zh": "自然灾害下的商业活动与交通韧性相关",
+          "en": "Relationship between business recovery and transportation resilience under natural disasters"
+        },
+        "join": {
+          "zh": "2026年9月",
+          "en": "Sep 2026"
+        },
+        "hometown": {
+          "zh": "山东青岛",
+          "en": "Qingdao, Shandong"
+        },
+        "hobbies": {
+          "zh": "摄影、看书、下棋",
+          "en": "Photography, reading and board games"
+        },
+        "email": "xinchangtian0326@163.com",
+        "bio": {
+          "zh": "本科毕业于昆明理工大学物流工程专业，现为昆明理工大学交通运输专业硕士研究生。主要研究方向为自然灾害下商业恢复情况与交通韧性的相关性。闲暇之余，喜欢摄影，看书。",
+          "en": "I obtained my bachelor’s degree in Logistics Engineering from Kunming University of Science and Technology. Currently, I am a postgraduate student majoring in Transportation Engineering at the same university. My main research focuses on the correlation between business recovery and transportation resilience under natural disasters. In my spare time, I enjoy photography and reading."
+        },
+        "achievements": []
+      },
+      {
+        "photo": "assets/team/current_文斐.jpg",
+        "name": {
+          "zh": "文斐",
+          "en": "Fei Wen"
+        },
+        "grade": {
+          "zh": "2026级",
+          "en": "2026 Cohort"
+        },
+        "major": {
+          "zh": "交通运输",
+          "en": "Transportation"
+        },
+        "undergrad": {
+          "zh": "昆明理工大学 交通运输专业",
+          "en": "Kunming University of Science and Technology, Transportation"
+        },
+        "research": {
+          "zh": "交通运输",
+          "en": "Urban travel behavior and the environmental impacts of transportation"
+        },
+        "join": {
+          "zh": "2025年9月",
+          "en": "Sep 2025"
+        },
+        "hometown": {
+          "zh": "广西南宁",
+          "en": "Nanning, Guangxi"
+        },
+        "hobbies": {
+          "zh": "羽毛球",
+          "en": "Badminton"
+        },
+        "email": "2848215463@qq.com",
+        "bio": {
+          "zh": "本科毕业于昆明理工大学交通运输专业，现为昆明理工大学交通运输专业硕士研究生。主要研究方向为城市出行行为与交通环境影响分析，关注多源时空数据方法在网约车需求天气敏感性识别中的应用。在闲暇之余，喜欢打羽毛球。",
+          "en": "I received my B.Eng. in Transportation Engineering from Kunming University of Science and Technology, where I am currently pursuing my M.Eng. in the same discipline. My research focuses on urban travel behavior and the effects of environmental factors on transportation demand, with an emphasis on applying multi-source spatiotemporal data methods to identify the weather sensitivity of ride-hailing demand. In my spare time, I enjoy playing badminton."
+        },
+        "achievements": []
+      },
+      {
+        "photo": "assets/team/current_陈永上.jpg",
+        "name": {
+          "zh": "陈永上",
+          "en": "Xayalath SIPHAKDY"
+        },
+        "grade": {
+          "zh": "2026级",
+          "en": "2026 Cohort"
+        },
+        "major": {
+          "zh": "物流工程与管理",
+          "en": "Logistics Engineering and Management"
+        },
+        "undergrad": {
+          "zh": "老挝国立大学，市场营销管理",
+          "en": "National University of Laos, Marketing Management"
+        },
+        "research": {
+          "zh": "内河航运的气候脆弱性与非线性阈值研究",
+          "en": "Climate vulnerability and nonlinear thresholds of inland waterway shipping"
+        },
+        "join": {
+          "zh": "2026年10月",
+          "en": "Oct 2026"
+        },
+        "hometown": {
+          "zh": "老挝",
+          "en": "Laos"
+        },
+        "hobbies": {
+          "zh": "游戏，电脑装机，收看经济事件",
+          "en": "Gaming, building PCs and following economic events"
+        },
+        "email": "siphakdyxayalath@gmail.com",
+        "bio": {
+          "zh": "本科毕业于老挝国立大学市场营销管理专业，现为昆明理工大学物流工程与管理专业硕士研究生。主要研究方向为内河航运的气候脆弱性与非线性阈值研究，另外还对仓库管理以及轨道物流等方向感兴趣。在闲暇之余，喜欢学习关于电脑知识和玩游戏。",
+          "en": "I graduated with a bachelor's degree in Marketing Management from the National University of Laos and I’m currently a master's student in Logistics Engineering and Management at Kunming University of Science and Technology. My primary research focuses on climate vulnerability and nonlinear threshold analysis in inland waterway shipping, and I am also interested in warehouse management and rail logistics. In my spare time, I enjoy learning about computer technology and playing games."
+        },
+        "achievements": []
+      }
+    ],
+    "graduates": [
+      {
+        "photo": "assets/team/graduate_葛磊.jpg",
+        "name": {
+          "zh": "葛磊",
+          "en": "Lei Ge"
+        },
+        "year": "2026",
+        "degree": {
+          "zh": "硕士",
+          "en": "Master's degree"
+        },
+        "research": {
+          "zh": "城市轨道交通可达性；耦合度；耦合协调性",
+          "en": "Urban rail transit accessibility; coupling degree and coupling coordination"
+        },
+        "destination": {
+          "zh": "成都轨道交通集团有限公司",
+          "en": "Chengdu Rail Transit Group Co., Ltd."
+        },
+        "email": "m18164698874@163.com",
+        "papers": [
+          {
+            "zh": "The Evolution of Coupling Coordination Between Urban Rail Transit Accessibility and Station Area Development, Transportation Research Board 2025 Annual Meeting, 2025.",
+            "en": "The Evolution of Coupling Coordination Between Urban Rail Transit Accessibility and Station Area Development, Transportation Research Board 2025 Annual Meeting, 2025."
+          },
+          {
+            "zh": "Public Service Accessibility and Regional Economic: A Spatial Econometric Study of Yunnan, China, Transportation Research Board 2026 Annual Meeting, 2026.",
+            "en": "Public Service Accessibility and Regional Economic: A Spatial Econometric Study of Yunnan, China, Transportation Research Board 2026 Annual Meeting, 2026."
+          }
+        ],
+        "message": {
+          "zh": "海压竹枝低复举，风吹山角晦还明",
+          "en": "Bent under heavy rain, the bamboo rises again; after the wind, the dark mountain corners turn bright."
+        }
+      },
+      {
+        "photo": "assets/team/graduate_韩思雨.jpg",
+        "name": {
+          "zh": "韩思雨",
+          "en": "Siyu Han"
+        },
+        "year": "2026",
+        "degree": {
+          "zh": "硕士",
+          "en": "Master's degree"
+        },
+        "research": {
+          "zh": "交通可达性",
+          "en": "Transportation accessibility"
+        },
+        "destination": {
+          "zh": "天府新区通用航空职业学院",
+          "en": "Tianfu New Area General Aviation Vocational College"
+        },
+        "email": "m19526673147@163.com",
+        "papers": [
+          {
+            "zh": "Public Service Accessibility and Regional Economic Development: A Spatial Econometric Study of Yunnan, China [C]. Transportation Research Board 2026 Annual Meeting, Washington, D.C, USA, 2026.",
+            "en": "Public Service Accessibility and Regional Economic Development: A Spatial Econometric Study of Yunnan, China [C]. Transportation Research Board 2026 Annual Meeting, Washington, D.C, USA, 2026."
+          }
+        ],
+        "message": {
+          "zh": "书上说，天下没有不散的筵席，但不要害怕，因为书上还说，人生何处不相逢呢。",
+          "en": "They say no feast lasts forever, but do not be afraid — for they also say that in this life we are sure to meet again."
+        }
+      },
+      {
+        "photo": "assets/team/graduate_莫云月.jpg",
+        "name": {
+          "zh": "莫云月",
+          "en": "Yunyue Mo"
+        },
+        "year": "2026",
+        "degree": {
+          "zh": "硕士",
+          "en": "Master's degree"
+        },
+        "research": {
+          "zh": "交通运输规划与管理",
+          "en": "Transportation Planning and Management"
+        },
+        "destination": {
+          "zh": "",
+          "en": ""
+        },
+        "email": "yym00117@163.com",
+        "papers": [],
+        "message": {
+          "zh": "",
+          "en": ""
+        }
+      },
+      {
+        "photo": "assets/team/graduate_林运龙.jpg",
+        "name": {
+          "zh": "林运龙",
+          "en": "Yunlong Lin"
+        },
+        "year": "2025",
+        "degree": {
+          "zh": "硕士",
+          "en": "Master's degree"
+        },
+        "research": {
+          "zh": "交通网络脆弱性研究",
+          "en": "Transportation network vulnerability"
+        },
+        "destination": {
+          "zh": "贺州市交通运输局",
+          "en": "Hezhou Transportation Bureau"
+        },
+        "email": "linyl022@163.com",
+        "papers": [
+          {
+            "zh": "Liu, J., Liu, Z., Lin, Y., Schonfeld, P., Chen, J., He, M., and Li, W. (August 14, 2026). \"Vulnerability Evaluation and Critical Turn-Back Interval Identification for an Urban Rail Transit Network.\" ASME. ASME J. Risk Uncertainty Part B. September 2026; 12(3): 031207. https://doi.org/10.1115/1.4072424",
+            "en": "Liu, J., Liu, Z., Lin, Y., Schonfeld, P., Chen, J., He, M., and Li, W. (August 14, 2026). \"Vulnerability Evaluation and Critical Turn-Back Interval Identification for an Urban Rail Transit Network.\" ASME. ASME J. Risk Uncertainty Part B. September 2026; 12(3): 031207. https://doi.org/10.1115/1.4072424"
+          }
+        ],
+        "message": {
+          "zh": "",
+          "en": ""
+        }
+      },
+      {
+        "photo": "assets/team/graduate_刘尉艺.jpg",
+        "name": {
+          "zh": "刘尉艺",
+          "en": "Weiyi Liu"
+        },
+        "year": "2025",
+        "degree": {
+          "zh": "硕士",
+          "en": "Master's degree"
+        },
+        "research": {
+          "zh": "交通安全",
+          "en": "Traffic safety"
+        },
+        "destination": {
+          "zh": "湖南云箭集团",
+          "en": "Hunan Yunjian Group Co., Ltd."
+        },
+        "email": "liuwy0929@163.com",
+        "papers": [],
+        "message": {
+          "zh": "",
+          "en": ""
+        }
+      },
+      {
+        "photo": "assets/team/graduate_王宇浩.jpg",
+        "name": {
+          "zh": "王宇浩",
+          "en": "Yuhao Wang"
+        },
+        "year": "2025",
+        "degree": {
+          "zh": "硕士",
+          "en": "Master's degree"
+        },
+        "research": {
+          "zh": "城市轨道交通网络韧性评估与复杂网络建模",
+          "en": "Urban rail transit network resilience assessment and complex network modeling"
+        },
+        "destination": {
+          "zh": "中国铁路集团昆明局有限公司",
+          "en": "China Railway Kunming Group Co., Ltd."
+        },
+        "email": "yuhao7195@163.com",
+        "papers": [
+          {
+            "zh": "WANG Y, LIU J, LI Z. The Resilience of an Urban Rail Transit Network: An Evaluation Approach Based on a Weighted Coupled Map Lattice Model[J]. Mathematics, 2025, 13(4): 608.",
+            "en": "WANG Y, LIU J, LI Z. The Resilience of an Urban Rail Transit Network: An Evaluation Approach Based on a Weighted Coupled Map Lattice Model[J]. Mathematics, 2025, 13(4): 608."
+          }
+        ],
+        "message": {
+          "zh": "学习和生活同样重要",
+          "en": "Learning matters as much as life itself."
+        }
+      },
+      {
+        "photo": "assets/team/graduate_赵莹.jpg",
+        "name": {
+          "zh": "赵莹",
+          "en": "Ying Zhao"
+        },
+        "year": "2025",
+        "degree": {
+          "zh": "硕士",
+          "en": "Master's degree"
+        },
+        "research": {
+          "zh": "车辆路径问题；物流规划",
+          "en": "Vehicle routing problems and logistics planning"
+        },
+        "destination": {
+          "zh": "西南交通大学希望学院",
+          "en": "Hope College, Southwest Jiaotong University"
+        },
+        "email": "zhaoy09123@163.com",
+        "papers": [
+          {
+            "zh": "OPTIMIZING VEHICLE ROUTING FOR MULTI-COMMODITY DISTRIBUTION WITHROUTE REDUNDANCY",
+            "en": "OPTIMIZING VEHICLE ROUTING FOR MULTI-COMMODITY DISTRIBUTION WITHROUTE REDUNDANCY"
+          }
+        ],
+        "message": {
+          "zh": "",
+          "en": ""
+        }
+      },
+      {
+        "photo": "assets/team/graduate_钱佳.jpg",
+        "name": {
+          "zh": "钱佳",
+          "en": "Jia Qian"
+        },
+        "year": "2024",
+        "degree": {
+          "zh": "硕士",
+          "en": "Master's degree"
+        },
+        "research": {
+          "zh": "交通网脆弱性评估",
+          "en": "Transportation network vulnerability assessment"
+        },
+        "destination": {
+          "zh": "",
+          "en": ""
+        },
+        "email": "505401171@qq.com",
+        "papers": [
+          {
+            "zh": "考虑列车折返的城市轨道交通网络脆弱性评估，中国安全科学学报，2023",
+            "en": "Vulnerability assessment of an urban rail transit network considering train turn-back operations, China Safety Science Journal, 2023."
+          }
+        ],
+        "message": {
+          "zh": "正入万山圈子里，一山放过一山拦；关关难过关关过，前路漫漫亦灿灿。",
+          "en": "Range after range of mountains lies ahead; every pass is hard, yet every pass is crossed, and the long road ahead is bright with promise."
+        }
+      }
+    ]
+  },
+  "projects": [
     {
-      "photo": "刘杰.jpg",
-      "sur": "刘",
+      "period": {
+        "zh": "2024.01–2026.12",
+        "en": "2024.01–2026.12"
+      },
       "zh": {
-        "name": "刘杰",
-        "en": "Jie Liu",
-        "role": "剑桥大学博士后 · 博士 · 副教授",
-        "bio": "主要研究方向为交通系统韧性、复杂网络理论与应用。主持国家自然科学基金青年项目1项，发表SCI/SSCI论文10余篇。",
-        "email": "liujie@kmust.edu.cn"
+        "title": "欧盟“玛丽·居里学者”项目（MSCA）",
+        "org": "项目主持",
+        "desc": "面向气候变化，研究道路基础设施网络韧性的测度方法与提升路径。"
       },
       "en": {
-        "name": "Jie Liu",
-        "en": "",
-        "role": "Postdoctoral Fellow at the University of Cambridge · Ph.D. · Associate Professor",
-        "bio": "Research focuses on transportation system resilience and complex network theory. Published 10+ SCI/SSCI papers.",
-        "email": "liujie@kmust.edu.cn"
+        "title": "EU Marie Skłodowska-Curie Actions Fellowship",
+        "org": "Principal Investigator",
+        "desc": "Measuring and enhancing road infrastructure network resilience to climate change."
       }
     },
     {
-      "photo": "王秋.jpg",
-      "sur": "王",
+      "period": {
+        "zh": "2026.01–2028.12",
+        "en": "2026.01–2028.12"
+      },
       "zh": {
-        "name": "王秋",
-        "en": "Qiu Wang",
-        "role": "硕士生"
+        "title": "国家自然科学基金青年科学基金项目（C类）",
+        "org": "项目主持",
+        "desc": "暴雨内涝下地铁—公交复合网络性能演化机理与韧性保障优化。"
       },
       "en": {
-        "name": "Qiu Wang",
-        "en": "",
-        "role": "Master's student"
+        "title": "NSFC Young Scientists Fund (Category C)",
+        "org": "Principal Investigator",
+        "desc": "Performance evolution and resilience assurance of the metro–bus composite network under rainstorm waterlogging."
       }
     },
     {
-      "photo": "刘芝宇.jpg",
-      "sur": "刘",
+      "period": {
+        "zh": "2025.01–2029.12",
+        "en": "2025.01–2029.12"
+      },
       "zh": {
-        "name": "刘芝宇",
-        "en": "Zhiyu Liu",
-        "role": "硕士生"
+        "title": "云南省“兴滇英才”支持计划青年项目",
+        "org": "项目主持",
+        "desc": "应对气候灾害的城市多模式交通复合网络韧性评估与保障研究。"
       },
       "en": {
-        "name": "Zhiyu Liu",
-        "en": "",
-        "role": "Master's student"
+        "title": "Yunnan Xingdian Talent Program (Youth)",
+        "org": "Principal Investigator",
+        "desc": "Resilience assessment and assurance of urban multimodal transport networks under climate disasters."
       }
     },
     {
-      "photo": "李周宇.jpg",
-      "sur": "李",
+      "period": {
+        "zh": "2023.06–2025.05",
+        "en": "2023.06–2025.05"
+      },
       "zh": {
-        "name": "李周宇",
-        "en": "Zhouyu Li",
-        "role": "硕士生"
+        "title": "云南省基础研究计划青年项目",
+        "org": "项目主持",
+        "desc": "面向乘客出行的城市轨道交通网络脆弱性评估方法。"
       },
       "en": {
-        "name": "Zhouyu Li",
-        "en": "",
-        "role": "Master's student"
+        "title": "Yunnan Basic Research Program (Youth)",
+        "org": "Principal Investigator",
+        "desc": "Passenger-oriented vulnerability assessment methods for urban rail transit networks."
       }
     },
     {
-      "photo": "高彦丹.jpg",
-      "sur": "高",
+      "period": {
+        "zh": "2024.03–2027.02",
+        "en": "2024.03–2027.02"
+      },
       "zh": {
-        "name": "高彦丹",
-        "en": "Yandan Gao",
-        "role": "硕士生"
+        "title": "云南省基础研究计划面上项目",
+        "org": "项目主持",
+        "desc": "强干扰事件下公路网络运行保障优化。"
       },
       "en": {
-        "name": "Yandan Gao",
-        "en": "",
-        "role": "Master's student"
+        "title": "Yunnan Basic Research Program (General)",
+        "org": "Principal Investigator",
+        "desc": "Operation assurance optimization of highway networks under severe disruption events."
       }
     },
     {
-      "photo": "张宇航.jpg",
-      "sur": "张",
+      "period": {
+        "zh": "2023.01–2023.12",
+        "en": "2023.01–2023.12"
+      },
       "zh": {
-        "name": "张宇航",
-        "en": "Yuhang Zhang",
-        "role": "硕士生"
+        "title": "昆明理工大学“双一流”交叉研究项目",
+        "org": "项目主持",
+        "desc": "多源数据驱动的城市公共交通复合网络可靠性研究。"
       },
       "en": {
-        "name": "Yuhang Zhang",
-        "en": "",
-        "role": "Master's student"
+        "title": "KUST Double First-Class Interdisciplinary Project",
+        "org": "Principal Investigator",
+        "desc": "Reliability of urban public transport composite networks driven by multi-source data."
       }
     },
     {
-      "photo": "王彩娟.jpg",
-      "sur": "王",
+      "period": {
+        "zh": "2025.01–2026.01",
+        "en": "2025.01–2026.01"
+      },
       "zh": {
-        "name": "王彩娟",
-        "en": "Caijuan Wang",
-        "role": "硕士生"
+        "title": "教育部哲学社会科学实验室开放课题",
+        "org": "项目主持",
+        "desc": "级联失效下跨境关键基础设施网络韧性评估与优化。"
       },
       "en": {
-        "name": "Caijuan Wang",
-        "en": "",
-        "role": "Master's student"
+        "title": "MOE Philosophy and Social Science Laboratory Open Project",
+        "org": "Principal Investigator",
+        "desc": "Resilience assessment and optimization of cross-border critical infrastructure networks under cascading failures."
       }
     },
     {
-      "photo": "辛畅恬.jpg",
-      "sur": "辛",
+      "period": {
+        "zh": "2023.09–2025.06",
+        "en": "2023.09–2025.06"
+      },
       "zh": {
-        "name": "辛畅恬",
-        "en": "Changtian Xin",
-        "role": "硕士生"
+        "title": "企业委托课题",
+        "org": "项目主持",
+        "desc": "智慧旅游网约车运营服务规范研究。"
       },
       "en": {
-        "name": "Changtian Xin",
-        "en": "",
-        "role": "Master's student"
+        "title": "Industry-Commissioned Project",
+        "org": "Principal Investigator",
+        "desc": "Operational service specifications for smart-tourism online ride-hailing."
       }
     },
     {
-      "photo": "文斐.jpg",
-      "sur": "文",
+      "period": {
+        "zh": "2023.01–2025.12",
+        "en": "2023.01–2025.12"
+      },
       "zh": {
-        "name": "文斐",
-        "en": "Fei Wen",
-        "role": "硕士生"
+        "title": "企业横向课题",
+        "org": "项目主持",
+        "desc": "贵阳高速公路路衍经济开发研究。"
       },
       "en": {
-        "name": "Fei Wen",
-        "en": "",
-        "role": "Master's student"
-      }
-    },
-    {
-      "photo": "陈永上.jpg",
-      "sur": "陈",
-      "zh": {
-        "name": "陈永上",
-        "en": "Yongshang Chen",
-        "role": "硕士生"
-      },
-      "en": {
-        "name": "Yongshang Chen",
-        "en": "",
-        "role": "Master's student"
+        "title": "Industry Horizontal Project",
+        "org": "Principal Investigator",
+        "desc": "Development of road-derived economy along the Guiyang expressway network."
       }
     }
   ],
   "publications": [
     {
       "year": "2026",
-      "doi": "https://doi.org/10.1016/j.ijdrr.2026.106292",
+      "url": "",
       "zh": {
-        "title": "受飓风引发风暴潮影响的交通系统韧性评估",
-        "meta": "网络韧性课题组 · 2026 · DOI"
+        "title": "超越内涝：评估极端降雨对道路网络的影响",
+        "meta": "Liu, J., Xu, Z., Li, W., & Macaskill, K. (2026). Reliability Engineering & System Safety, 112308."
       },
       "en": {
-        "title": "Resilience assessment of transportation systems subject to hurricane-induced storm surge",
-        "meta": "Network Resilience Group · 2026 · DOI"
+        "title": "Beyond Waterlogging: Evaluating the Impact of Extreme Rainfall on the Road Network",
+        "meta": "Liu, J., Xu, Z., Li, W., & Macaskill, K. (2026). Reliability Engineering & System Safety, 112308."
+      }
+    },
+    {
+      "year": "2026",
+      "url": "",
+      "zh": {
+        "title": "极端降雨下的道路运输韧性：整合多重影响因素与延误传播",
+        "meta": "Liu, J., Xu, Z., Wan, L., & MacAskill, K. (2026). International Journal of Disaster Risk Reduction, 106024."
+      },
+      "en": {
+        "title": "Road Transport Resilience under Extreme Rainfall: Integrating Multiple Impact Factors and Delay Propagation",
+        "meta": "Liu, J., Xu, Z., Wan, L., & MacAskill, K. (2026). International Journal of Disaster Risk Reduction, 106024."
+      }
+    },
+    {
+      "year": "2025",
+      "url": "",
+      "zh": {
+        "title": "融合 BERT 与 CNN 的混合集成学习模型预测城市轨道交通事故后果",
+        "meta": "Liu, J., Liu, W., Li, X., Chen, A., Schonfeld, P. M., & Du, B. (2025). IEEE Transactions on Intelligent Transportation Systems."
+      },
+      "en": {
+        "title": "Hybrid Ensemble Learning Model Combining BERT and CNN for Predicting Urban Rail Transit Accident Consequences",
+        "meta": "Liu, J., Liu, W., Li, X., Chen, A., Schonfeld, P. M., & Du, B. (2025). IEEE Transactions on Intelligent Transportation Systems."
+      }
+    },
+    {
+      "year": "2022",
+      "url": "",
+      "zh": {
+        "title": "纳入时间可靠性的城市轨道交通网络可达性测度：以中国武汉为例",
+        "meta": "Liu, J., He, M., Schonfeld, P. M., Kato, H., & Li, A. (2022). Transportation Research Part A: Policy and Practice, 165, 471–489."
+      },
+      "en": {
+        "title": "Measures of accessibility incorporating time reliability for an urban rail transit network: A case study in Wuhan, China",
+        "meta": "Liu, J., He, M., Schonfeld, P. M., Kato, H., & Li, A. (2022). Transportation Research Part A: Policy and Practice, 165, 471–489."
+      }
+    },
+    {
+      "year": "2022",
+      "url": "",
+      "zh": {
+        "title": "通过增设折返线降低城市轨道交通网络面向乘客的脆弱性",
+        "meta": "Liu, J., Schonfeld, P. M., Zhan, S., Wang, K. C., & Peng, Q. (2022). Transportmetrica B: Transport Dynamics, 10(1), 667–692."
+      },
+      "en": {
+        "title": "Reducing an urban rail transit network’s passenger-oriented vulnerability by adding turn-back tracks",
+        "meta": "Liu, J., Schonfeld, P. M., Zhan, S., Wang, K. C., & Peng, Q. (2022). Transportmetrica B: Transport Dynamics, 10(1), 667–692."
       }
     }
   ],
+  "patents": [
+    {
+      "year": "",
+      "zh": {
+        "title": "基于集成学习模型预测城市轨道交通事故后果的方法",
+        "meta": "国家发明专利"
+      },
+      "en": {
+        "title": "A method for predicting urban rail transit accident consequences based on an ensemble learning model",
+        "meta": "Chinese invention patent"
+      }
+    },
+    {
+      "year": "",
+      "zh": {
+        "title": "用于测量和最小化城轨网络脆弱性的方法",
+        "meta": "国家发明专利"
+      },
+      "en": {
+        "title": "A method for measuring and minimizing the vulnerability of urban rail transit networks",
+        "meta": "Chinese invention patent"
+      }
+    },
+    {
+      "year": "",
+      "zh": {
+        "title": "一种城市轨道交通网络出行时间可靠性预测方法",
+        "meta": "国家发明专利"
+      },
+      "en": {
+        "title": "A travel-time reliability prediction method for urban rail transit networks",
+        "meta": "Chinese invention patent"
+      }
+    },
+    {
+      "year": "",
+      "zh": {
+        "title": "一种交通事故三支致因规则的快速提取方法及系统",
+        "meta": "国家发明专利"
+      },
+      "en": {
+        "title": "A rapid extraction method and system for three-way accident-causation rules",
+        "meta": "Chinese invention patent"
+      }
+    },
+    {
+      "year": "",
+      "zh": {
+        "title": "一种基于订单数据的共享电动自行车系统使用效率测算方法、系统、设备及存储介质",
+        "meta": "国家发明专利"
+      },
+      "en": {
+        "title": "An order-data-based efficiency measurement method, system, device and storage medium for shared e-bike systems",
+        "meta": "Chinese invention patent"
+      }
+    }
+  ],
+  "patentNote": {
+    "zh": "以下为导师学院主页公开的代表性发明专利；完整授权专利清单持续整理中。",
+    "en": "Representative invention patents listed on the group leader’s faculty page. The complete granted-patent list is being compiled."
+  },
   "outputs": [
     {
       "date": "2026-10",
@@ -325,7 +1263,8 @@
       "en": {
         "title": "Resilience assessment of transportation systems subjected to hurricane-induced storm surge",
         "venue": "Int. J. Disaster Risk Reduction, 2026 · Xuechen Ni, Maria Koliou"
-      }
+      },
+      "cat": "stone"
     },
     {
       "date": "2026-10",
@@ -339,7 +1278,8 @@
       "en": {
         "title": "Disproportionate exposure to extreme floods in historically redlined U.S. communities",
         "venue": "Nature Communications, 2026"
-      }
+      },
+      "cat": "stone"
     },
     {
       "date": "2026-09",
@@ -353,7 +1293,8 @@
       "en": {
         "title": "Dynamic resilience assessment of global shipping networks against cascading effects",
         "venue": "Sustainable Horizons, 2026 · Huijun Yang et al."
-      }
+      },
+      "cat": "stone"
     },
     {
       "date": "2026-08",
@@ -367,7 +1308,8 @@
       "en": {
         "title": "Vulnerability Evaluation and Critical Turn-Back Interval Identification for an Urban Rail Transit Network",
         "venue": "ASCE-ASME J. Risk & Uncertainty in Eng. Systems, Part B · Jie Liu et al."
-      }
+      },
+      "cat": "team"
     },
     {
       "date": "2026-06",
@@ -381,7 +1323,8 @@
       "en": {
         "title": "Resilience assessment of multimodal container ports under operational disruptions",
         "venue": "Transportation Research Part A, 2026 · Jinglin Zhang et al."
-      }
+      },
+      "cat": "stone"
     },
     {
       "date": "2026-05",
@@ -395,7 +1338,8 @@
       "en": {
         "title": "From flood-prone to flood-ready: restoration-adaptation interplay in multimodal transport networks",
         "venue": "Reliability Engineering & System Safety · Chunhong Li et al."
-      }
+      },
+      "cat": "stone"
     },
     {
       "date": "2026-05",
@@ -409,7 +1353,8 @@
       "en": {
         "title": "Assessing and improving multi-perspective redundancy in multimodal transportation networks",
         "venue": "Reliability Engineering & System Safety · Wenxin Ma et al."
-      }
+      },
+      "cat": "stone"
     },
     {
       "date": "2026-05",
@@ -423,7 +1368,8 @@
       "en": {
         "title": "Urban rail transit resilience: a systematic review of influencing factors and enhancement strategies",
         "venue": "Transport Reviews · Xiaowei Liu, Jinqu Chen, Bo Du, Jie Liu, Qiyuan Peng"
-      }
+      },
+      "cat": "team"
     },
     {
       "date": "2026-04",
@@ -437,7 +1383,8 @@
       "en": {
         "title": "Dynamic port resilience assessment in the maritime network",
         "venue": "Reliability Engineering & System Safety · Huiyan Zhang et al."
-      }
+      },
+      "cat": "stone"
     },
     {
       "date": "2026-04",
@@ -451,7 +1398,8 @@
       "en": {
         "title": "Resilience Space of Interdependent Networks: Insights from Industrial Symbiosis",
         "venue": "Reliability Engineering & System Safety · Zizhen Xu, Jie Liu et al."
-      }
+      },
+      "cat": "team"
     },
     {
       "date": "2026-04",
@@ -465,7 +1413,8 @@
       "en": {
         "title": "Understanding flood risk in public transit systems: accessibility and vulnerability analysis in Iowa",
         "venue": "Int. J. Disaster Risk Reduction, 2025 · Yazeed Alabbad, Ibrahim Demir"
-      }
+      },
+      "cat": "stone"
     },
     {
       "date": "2026-03",
@@ -479,7 +1428,8 @@
       "en": {
         "title": "Integrated resilience dynamic assessment framework for urban road transportation systems",
         "venue": "Journal of Cleaner Production · Qi Ai et al."
-      }
+      },
+      "cat": "stone"
     },
     {
       "date": "2026-03",
@@ -493,7 +1443,8 @@
       "en": {
         "title": "Identifying critical metro stations and optimal recovery order from a resilience perspective",
         "venue": "Journal of Beijing Jiaotong University · Jie Liu et al."
-      }
+      },
+      "cat": "team"
     },
     {
       "date": "2026-02",
@@ -507,7 +1458,8 @@
       "en": {
         "title": "Beyond waterlogging: impact of extreme rainfall on the road network",
         "venue": "Reliability Engineering & System Safety · Jie Liu, Zizhen Xu, Li Wan, Kristen MacAskill"
-      }
+      },
+      "cat": "team"
     },
     {
       "date": "2026-02",
@@ -521,16 +1473,170 @@
       "en": {
         "title": "Road transport resilience under extreme rainfall: impact factors and delay propagation",
         "venue": "Int. J. Disaster Risk Reduction · Jie Liu, Zizhen Xu, Li Wan, Kristen MacAskill"
+      },
+      "cat": "team"
+    }
+  ],
+  "partners": [
+    {
+      "url": "https://www.cam.ac.uk/",
+      "mono": "CAM",
+      "zh": {
+        "name": "剑桥大学",
+        "type": "玛丽·居里博士后单位 · 英国"
+      },
+      "en": {
+        "name": "University of Cambridge",
+        "type": "MSCA Host Institution · UK"
+      }
+    },
+    {
+      "url": "https://www.st-edmunds.cam.ac.uk/",
+      "mono": "SEC",
+      "zh": {
+        "name": "剑桥大学圣埃德蒙德学院",
+        "type": "博士后高级研究员 · 英国"
+      },
+      "en": {
+        "name": "St Edmund's College, Cambridge",
+        "type": "Senior Research Associate · UK"
+      }
+    },
+    {
+      "url": "https://www.tudelft.nl/en",
+      "mono": "TUD",
+      "zh": {
+        "name": "代尔夫特理工大学",
+        "type": "访问学者 · 荷兰"
+      },
+      "en": {
+        "name": "Delft University of Technology",
+        "type": "Visiting Scholar · Netherlands"
+      }
+    },
+    {
+      "url": "https://umd.edu/",
+      "mono": "UMD",
+      "zh": {
+        "name": "美国马里兰大学",
+        "type": "博士联合培养 · 美国"
+      },
+      "en": {
+        "name": "University of Maryland, College Park",
+        "type": "Joint Ph.D. Training · USA"
+      }
+    },
+    {
+      "url": "https://www.swjtu.edu.cn/",
+      "mono": "SWJTU",
+      "zh": {
+        "name": "西南交通大学",
+        "type": "本科 / 博士学位培养单位"
+      },
+      "en": {
+        "name": "Southwest Jiaotong University",
+        "type": "B.Eng. / Ph.D. Alma Mater"
+      }
+    },
+    {
+      "url": "https://www.atkinsrealis.com/",
+      "mono": "AR",
+      "zh": {
+        "name": "AtkinsRéalis",
+        "type": "产业合作 · 项目顾问 · 英国"
+      },
+      "en": {
+        "name": "AtkinsRéalis",
+        "type": "Industry Collaboration · Project Consultant · UK"
       }
     }
   ],
+  "join": {
+    "address": {
+      "zh": "云南省昆明市呈贡区，昆明理工大学呈贡校区 交通工程学院 交通楼 A411",
+      "en": "Room A411, Transportation Building, Faculty of Transportation Engineering, Kunming University of Science and Technology, Chenggong Campus, Kunming, Yunnan, China"
+    },
+    "mapUrl": "https://uri.amap.com/search?keyword=昆明理工大学呈贡校区交通工程学院交通楼A411",
+    "qr": "assets/qrcode.jpg",
+    "email": "2437937284@qq.com"
+  },
   "contact": {
     "mail": "2437937284@qq.com"
   },
-  "accounts": [
+  "aboutMore": {
+    "zh": "团队负责人刘杰博士为副教授、硕士生导师，剑桥大学博士后、剑桥大学圣埃德蒙德学院研究员、欧盟“玛丽·居里学者”。研究融合复杂网络建模、交通大数据、机器学习与优化方法，覆盖交通韧性与可靠性、交通运营管理、大数据挖掘与运用、灾害应急管理及社会可持续性等方向；成果发表于 Reliability Engineering & System Safety、International Journal of Disaster Risk Reduction、IEEE Transactions on Intelligent Transportation Systems、Transportation Research Part A、Transportmetrica B 等期刊。",
+    "en": "The group is led by Dr. Jie Liu, Associate Professor and Master’s Supervisor, Postdoctoral Research Fellow at the University of Cambridge, Senior Research Associate at St Edmund’s College, and Marie Skłodowska-Curie Fellow. Our work integrates complex-network modeling, transport big data, machine learning and optimization across resilience and reliability, operations management, data mining, emergency management and social sustainability. Our papers appear in journals such as Reliability Engineering & System Safety, International Journal of Disaster Risk Reduction, IEEE Transactions on Intelligent Transportation Systems, Transportation Research Part A and Transportmetrica B."
+  },
+  "aboutMore2": {
+    "zh": "团队主持欧盟玛丽·居里学者项目、国家自然科学基金青年科学基金项目、云南省“兴滇英才”项目及多项省部级与企业课题，与剑桥大学、代尔夫特理工大学、美国马里兰大学、西南交通大学等高校和机构保持合作，支持成员开展国际交流、联合研究与继续深造。",
+    "en": "The group leads MSCA, NSFC Young Scientists Fund, Yunnan Xingdian Talent and other provincial and industry projects, and collaborates with the University of Cambridge, Delft University of Technology, the University of Maryland and Southwest Jiaotong University. We support international exchange, joint research and further study."
+  },
+  "highlights": [
     {
-      "account": "admin@qq.com",
-      "password": "resilience2026"
+      "icon": "weather",
+      "zh": {
+        "title": "极端场景与韧性评估",
+        "desc": "面向暴雨内涝、极端降雨、风暴潮与级联失效，研究网络性能演化、关键节点识别与恢复优化。"
+      },
+      "en": {
+        "title": "Extreme events & resilience",
+        "desc": "Performance evolution, critical-asset identification and recovery optimization under rainstorms, storm surge and cascading failures."
+      }
+    },
+    {
+      "icon": "data",
+      "zh": {
+        "title": "数据驱动与智能建模",
+        "desc": "融合多源交通数据、复杂网络、深度学习与集成学习，解决真实运营与应急决策问题。"
+      },
+      "en": {
+        "title": "Data-driven intelligence",
+        "desc": "Multi-source data, network science, deep learning and ensemble learning for operations and emergency decisions."
+      }
+    },
+    {
+      "icon": "route",
+      "zh": {
+        "title": "多层次科研项目",
+        "desc": "主持欧盟玛丽·居里、国家自然科学基金、兴滇英才及省部级、企业委托课题。"
+      },
+      "en": {
+        "title": "Funded research portfolio",
+        "desc": "MSCA, NSFC, Xingdian Talent and provincial/industry projects led by the group."
+      }
+    },
+    {
+      "icon": "global",
+      "zh": {
+        "title": "国际合作与深造网络",
+        "desc": "依托剑桥等海外合作单位，提供联合研究、访学交流与读博深造资源。"
+      },
+      "en": {
+        "title": "Global network & mentoring",
+        "desc": "Cambridge-centered partnerships supporting joint research, visits and PhD progression."
+      }
+    }
+  ],
+  "stats": [
+    {
+      "value": "40+",
+      "zh": "学术论文",
+      "en": "Papers"
+    },
+    {
+      "value": "9",
+      "zh": "主持课题",
+      "en": "Led projects"
+    },
+    {
+      "value": "6+",
+      "zh": "授权专利",
+      "en": "Patents"
+    },
+    {
+      "value": "6",
+      "zh": "合作机构",
+      "en": "Partners"
     }
   ]
 }
