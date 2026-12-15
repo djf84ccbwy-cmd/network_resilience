@@ -1250,233 +1250,6 @@
     "zh": "以下为导师学院主页公开的代表性发明专利；完整授权专利清单持续整理中。",
     "en": "Representative invention patents listed on the group leader’s faculty page. The complete granted-patent list is being compiled."
   },
-  "outputs": [
-    {
-      "date": "2026-10",
-      "mp": "https://mp.weixin.qq.com/s/qj2uipHiYWNDT4-GhTyfMg",
-      "src": "https://doi.org/10.1016/j.ijdrr.2026.106292",
-      "zh": {
-        "title": "他山之石：受飓风引发风暴潮影响的交通系统韧性评估",
-        "enName": "Resilience assessment of transportation systems subjected to hurricane-induced storm surge",
-        "venue": "Int. J. Disaster Risk Reduction, 2026 · Xuechen Ni, Maria Koliou"
-      },
-      "en": {
-        "title": "Resilience assessment of transportation systems subjected to hurricane-induced storm surge",
-        "venue": "Int. J. Disaster Risk Reduction, 2026 · Xuechen Ni, Maria Koliou"
-      },
-      "cat": "stone"
-    },
-    {
-      "date": "2026-10",
-      "mp": "https://mp.weixin.qq.com/s/9AgT0S31gQwGxWRjGGhycg",
-      "src": "https://doi.org/10.1038/s41467-026-76024-2",
-      "zh": {
-        "title": "他山之石：美国历史上曾被“红线”划定的社区面临极端洪水的暴露风险不成比例",
-        "enName": "Disproportionate exposure to extreme floods in historically redlined U.S. communities",
-        "venue": "Nature Communications, 2026"
-      },
-      "en": {
-        "title": "Disproportionate exposure to extreme floods in historically redlined U.S. communities",
-        "venue": "Nature Communications, 2026"
-      },
-      "cat": "stone"
-    },
-    {
-      "date": "2026-09",
-      "mp": "https://mp.weixin.qq.com/s/16nvFSdS11xizkpPo3m8Gw",
-      "src": "https://doi.org/10.1016/j.horiz.2026.100184",
-      "zh": {
-        "title": "他山之石：面向级联失效效应的全球航运网络动态韧性评估——基于AIS数据驱动的复杂网络分析",
-        "enName": "Dynamic resilience assessment of global shipping networks against cascading effects: An AIS data-driven complex network analysis",
-        "venue": "Sustainable Horizons, 2026 · Huijun Yang et al."
-      },
-      "en": {
-        "title": "Dynamic resilience assessment of global shipping networks against cascading effects",
-        "venue": "Sustainable Horizons, 2026 · Huijun Yang et al."
-      },
-      "cat": "stone"
-    },
-    {
-      "date": "2026-08",
-      "mp": "https://mp.weixin.qq.com/s/BbpEvWy_F_qwR7gJITf1PA",
-      "src": "https://doi.org/10.1115/1.4072424",
-      "zh": {
-        "title": "城市轨道交通网络脆弱性评估与关键折返区段识别",
-        "enName": "Vulnerability Evaluation and Critical Turn-Back Interval Identification for an Urban Rail Transit Network",
-        "venue": "ASCE-ASME J. Risk & Uncertainty in Eng. Systems, Part B · Jie Liu et al."
-      },
-      "en": {
-        "title": "Vulnerability Evaluation and Critical Turn-Back Interval Identification for an Urban Rail Transit Network",
-        "venue": "ASCE-ASME J. Risk & Uncertainty in Eng. Systems, Part B · Jie Liu et al."
-      },
-      "cat": "team"
-    },
-    {
-      "date": "2026-06",
-      "mp": "https://mp.weixin.qq.com/s/wqMjsLMB-07kexFWYrAS5Q",
-      "src": "https://doi.org/10.1016/j.tra.2026.104987",
-      "zh": {
-        "title": "他山之石：运营中断下多式联运集装箱港口韧性评估：一项全局敏感性分析",
-        "enName": "Resilience assessment of multimodal container ports under operational disruptions: a global sensitivity analysis",
-        "venue": "Transportation Research Part A, 2026 · Jinglin Zhang et al."
-      },
-      "en": {
-        "title": "Resilience assessment of multimodal container ports under operational disruptions",
-        "venue": "Transportation Research Part A, 2026 · Jinglin Zhang et al."
-      },
-      "cat": "stone"
-    },
-    {
-      "date": "2026-05",
-      "mp": "https://mp.weixin.qq.com/s/svt_ULOkh-Q12FbFpjUTvA",
-      "src": "https://doi.org/10.1016/j.ress.2025.111737",
-      "zh": {
-        "title": "他山之石：从易受洪水影响到防洪准备：建设韧性多模式交通网络中的恢复与适应互动",
-        "enName": "From flood-prone to flood-ready: The restoration-adaptation interplay in building resilient multimodal transport networks",
-        "venue": "Reliability Engineering & System Safety · Chunhong Li et al."
-      },
-      "en": {
-        "title": "From flood-prone to flood-ready: restoration-adaptation interplay in multimodal transport networks",
-        "venue": "Reliability Engineering & System Safety · Chunhong Li et al."
-      },
-      "cat": "stone"
-    },
-    {
-      "date": "2026-05",
-      "mp": "https://mp.weixin.qq.com/s/Eg4fQ4-3IdBtWkTYsceaaA",
-      "src": "https://doi.org/10.1016/j.ress.2025.111630",
-      "zh": {
-        "title": "他山之石：多模式交通网络路段级多维度冗余评估与优化",
-        "enName": "Assessing and improving multi-perspective redundancy at segment level in multimodal transportation networks",
-        "venue": "Reliability Engineering & System Safety · Wenxin Ma et al."
-      },
-      "en": {
-        "title": "Assessing and improving multi-perspective redundancy in multimodal transportation networks",
-        "venue": "Reliability Engineering & System Safety · Wenxin Ma et al."
-      },
-      "cat": "stone"
-    },
-    {
-      "date": "2026-05",
-      "mp": "https://mp.weixin.qq.com/s/4oDbS0CdCBP29_otTXXywQ",
-      "src": "https://doi.org/10.1080/01441647.2026.2664410",
-      "zh": {
-        "title": "城市轨道交通韧性：影响因素及提升策略的系统综述",
-        "enName": "Urban rail transit resilience: a systematic review of influencing factors and enhancement strategies",
-        "venue": "Transport Reviews · Xiaowei Liu, Jinqu Chen, Bo Du, Jie Liu, Qiyuan Peng"
-      },
-      "en": {
-        "title": "Urban rail transit resilience: a systematic review of influencing factors and enhancement strategies",
-        "venue": "Transport Reviews · Xiaowei Liu, Jinqu Chen, Bo Du, Jie Liu, Qiyuan Peng"
-      },
-      "cat": "team"
-    },
-    {
-      "date": "2026-04",
-      "mp": "https://mp.weixin.qq.com/s/GGocZPQRqjY5OfjErwPzBg",
-      "src": "https://linkinghub.elsevier.com/retrieve/pii/S0951832025011275",
-      "zh": {
-        "title": "他山之石：海运网络动态韧性评估：基于级联失效与流量演变的建模",
-        "enName": "Dynamic port resilience assessment in the maritime network: modeling flow evolution and cascading failure",
-        "venue": "Reliability Engineering & System Safety · Huiyan Zhang et al."
-      },
-      "en": {
-        "title": "Dynamic port resilience assessment in the maritime network",
-        "venue": "Reliability Engineering & System Safety · Huiyan Zhang et al."
-      },
-      "cat": "stone"
-    },
-    {
-      "date": "2026-04",
-      "mp": "https://mp.weixin.qq.com/s/UxticOdw40IwafZCQKiEYw",
-      "src": "https://doi.org/10.1016/j.ress.2026.112746",
-      "zh": {
-        "title": "工业共生网络的韧性空间：一项跨35个案例的深度研究",
-        "enName": "Resilience Space of Interdependent Networks: Insights from Industrial Symbiosis",
-        "venue": "Reliability Engineering & System Safety · Zizhen Xu, Jie Liu et al."
-      },
-      "en": {
-        "title": "Resilience Space of Interdependent Networks: Insights from Industrial Symbiosis",
-        "venue": "Reliability Engineering & System Safety · Zizhen Xu, Jie Liu et al."
-      },
-      "cat": "team"
-    },
-    {
-      "date": "2026-04",
-      "mp": "https://mp.weixin.qq.com/s/o9v6_Yg0pTxepA4_uIjZmA",
-      "src": "",
-      "zh": {
-        "title": "他山之石：当洪水来袭，你还能按时上班吗？一项关于公共交通系统脆弱性的深度研究",
-        "enName": "Understanding flood risk in public transit systems: Insights from accessibility and vulnerability analysis in Iowa",
-        "venue": "Int. J. Disaster Risk Reduction, 2025 · Yazeed Alabbad, Ibrahim Demir"
-      },
-      "en": {
-        "title": "Understanding flood risk in public transit systems: accessibility and vulnerability analysis in Iowa",
-        "venue": "Int. J. Disaster Risk Reduction, 2025 · Yazeed Alabbad, Ibrahim Demir"
-      },
-      "cat": "stone"
-    },
-    {
-      "date": "2026-03",
-      "mp": "https://mp.weixin.qq.com/s/78Pv0_dvQW-gu7_LsPSqcQ",
-      "src": "https://doi.org/10.1016/j.jclepro.2026.147987",
-      "zh": {
-        "title": "他山之石：日常干扰下城市道路交通系统综合弹性动态评估框架",
-        "enName": "An integrated resilience dynamic assessment framework for urban road transportation systems under daily disruptions",
-        "venue": "Journal of Cleaner Production · Qi Ai et al."
-      },
-      "en": {
-        "title": "Integrated resilience dynamic assessment framework for urban road transportation systems",
-        "venue": "Journal of Cleaner Production · Qi Ai et al."
-      },
-      "cat": "stone"
-    },
-    {
-      "date": "2026-03",
-      "mp": "https://mp.weixin.qq.com/s/f1kBSMbA2v1KOWtmY0UGyA",
-      "src": "https://link.cnki.net/urlid/11.5258.U.20251127.1453.002",
-      "zh": {
-        "title": "北京交通大学学报发文：识别“最脆弱”的地铁站与最优恢复顺序",
-        "enName": "韧性视角下城规交通关键车站识别与恢复顺序优化",
-        "venue": "北京交通大学学报 · 刘杰、李周宇、石庄彬、王宇浩、何明卫"
-      },
-      "en": {
-        "title": "Identifying critical metro stations and optimal recovery order from a resilience perspective",
-        "venue": "Journal of Beijing Jiaotong University · Jie Liu et al."
-      },
-      "cat": "team"
-    },
-    {
-      "date": "2026-02",
-      "mp": "https://mp.weixin.qq.com/s/kMRCmbzDa4NKf9iGwC2BEw",
-      "src": "https://authors.elsevier.com/sd/article/S0951-8320(26)00124-9",
-      "zh": {
-        "title": "不止于内涝：极端降雨对道路网络的影响评估",
-        "enName": "Beyond waterlogging: Evaluating the impact of extreme rainfall on the road network",
-        "venue": "Reliability Engineering & System Safety · Jie Liu, Zizhen Xu, Li Wan, Kristen MacAskill"
-      },
-      "en": {
-        "title": "Beyond waterlogging: impact of extreme rainfall on the road network",
-        "venue": "Reliability Engineering & System Safety · Jie Liu, Zizhen Xu, Li Wan, Kristen MacAskill"
-      },
-      "cat": "team"
-    },
-    {
-      "date": "2026-02",
-      "mp": "https://mp.weixin.qq.com/s/XvuzoLMvoC62ykMZ0zWgtQ",
-      "src": "https://www.sciencedirect.com/science/article/pii/S2212420926000361",
-      "zh": {
-        "title": "IJDRR发文：暴雨下的道路韧性——整合多种影响因素与延误传播",
-        "enName": "Road Transport Resilience under Extreme Rainfall: Integrating Multiple Impact Factors and Delay Propagation",
-        "venue": "Int. J. Disaster Risk Reduction · Jie Liu, Zizhen Xu, Li Wan, Kristen MacAskill"
-      },
-      "en": {
-        "title": "Road transport resilience under extreme rainfall: impact factors and delay propagation",
-        "venue": "Int. J. Disaster Risk Reduction · Jie Liu, Zizhen Xu, Li Wan, Kristen MacAskill"
-      },
-      "cat": "team"
-    }
-  ],
   "partners": [
     {
       "url": "https://www.cam.ac.uk/",
@@ -1637,6 +1410,154 @@
       "value": "6",
       "zh": "合作机构",
       "en": "Partners"
+    }
+  ],
+  "members": [
+    {
+      "photo": "/assets/leader_刘杰.jpg"
+    },
+    {
+      "photo": "/assets/current_王秋.jpg"
+    },
+    {
+      "photo": "/assets/current_刘芝宇.jpg"
+    },
+    {
+      "photo": "/assets/current_李周宇.jpg"
+    },
+    {
+      "photo": "/assets/current_高彦丹.jpg"
+    },
+    {
+      "photo": "/assets/current_张宇航.jpg"
+    },
+    {
+      "photo": "/assets/current_王彩娟.jpg"
+    },
+    {
+      "photo": "/assets/current_辛畅恬.jpg"
+    },
+    {
+      "photo": "/assets/current_文斐.jpg"
+    },
+    {
+      "photo": "/assets/current_陈永上.jpg"
+    },
+    {
+      "photo": "/assets/graduate_葛磊.jpg"
+    },
+    {
+      "photo": "/assets/graduate_韩思雨.jpg"
+    },
+    {
+      "photo": "/assets/graduate_莫云月.jpg"
+    },
+    {
+      "photo": "/assets/graduate_林运龙.jpg"
+    },
+    {
+      "photo": "/assets/graduate_刘尉艺.jpg"
+    },
+    {
+      "photo": "/assets/graduate_王宇浩.jpg"
+    },
+    {
+      "photo": "/assets/graduate_赵莹.jpg"
+    },
+    {
+      "photo": "/assets/graduate_钱佳.jpg"
+    }
+  ],
+  "outputs": [
+    {
+      "date": "2026-10",
+      "mp": "https://mp.weixin.qq.com/s/qj2uipHiYWNDT4-GhTyfMg",
+      "src": "https://doi.org/10.1016/j.ijdrr.2026.106292",
+      "zh_title": "`"
+    },
+    {
+      "date": "2026-10",
+      "mp": "https://mp.weixin.qq.com/s/9AgT0S31gQwGxWRjGGhycg",
+      "src": "https://doi.org/10.1038/s41467-026-76024-2",
+      "zh_title": "`"
+    },
+    {
+      "date": "2026-09",
+      "mp": "https://mp.weixin.qq.com/s/16nvFSdS11xizkpPo3m8Gw",
+      "src": "https://doi.org/10.1016/j.horiz.2026.100184",
+      "zh_title": "`"
+    },
+    {
+      "date": "2026-08",
+      "mp": "https://mp.weixin.qq.com/s/BbpEvWy_F_qwR7gJITf1PA",
+      "src": "https://doi.org/10.1115/1.4072424",
+      "zh_title": "`"
+    },
+    {
+      "date": "2026-06",
+      "mp": "https://mp.weixin.qq.com/s/wqMjsLMB-07kexFWYrAS5Q",
+      "src": "https://doi.org/10.1016/j.tra.2026.104987",
+      "zh_title": "`"
+    },
+    {
+      "date": "2026-05",
+      "mp": "https://mp.weixin.qq.com/s/svt_ULOkh-Q12FbFpjUTvA",
+      "src": "https://doi.org/10.1016/j.ress.2025.111737",
+      "zh_title": "`"
+    },
+    {
+      "date": "2026-05",
+      "mp": "https://mp.weixin.qq.com/s/Eg4fQ4-3IdBtWkTYsceaaA",
+      "src": "https://doi.org/10.1016/j.ress.2025.111630",
+      "zh_title": "`"
+    },
+    {
+      "date": "2026-05",
+      "mp": "https://mp.weixin.qq.com/s/4oDbS0CdCBP29_otTXXywQ",
+      "src": "https://doi.org/10.1080/01441647.2026.2664410",
+      "zh_title": "`"
+    },
+    {
+      "date": "2026-04",
+      "mp": "https://mp.weixin.qq.com/s/GGocZPQRqjY5OfjErwPzBg",
+      "src": "https://linkinghub.elsevier.com/retrieve/pii/S0951832025011275",
+      "zh_title": "`"
+    },
+    {
+      "date": "2026-04",
+      "mp": "https://mp.weixin.qq.com/s/UxticOdw40IwafZCQKiEYw",
+      "src": "https://doi.org/10.1016/j.ress.2026.112746",
+      "zh_title": "`"
+    },
+    {
+      "date": "2026-04",
+      "mp": "https://mp.weixin.qq.com/s/o9v6_Yg0pTxepA4_uIjZmA",
+      "src": "",
+      "zh_title": "`"
+    },
+    {
+      "date": "2026-03",
+      "mp": "https://mp.weixin.qq.com/s/78Pv0_dvQW-gu7_LsPSqcQ",
+      "src": "https://doi.org/10.1016/j.jclepro.2026.147987",
+      "zh_title": "`"
+    },
+    {
+      "date": "2026-03",
+      "mp": "https://mp.weixin.qq.com/s/f1kBSMbA2v1KOWtmY0UGyA",
+      "src": "https://link.cnki.net/urlid/11.5258.U.20251127.1453.002",
+      "zh_title": "`"
+    },
+    {
+      "date": "2026-02",
+      "mp": "https://mp.weixin.qq.com/s/kMRCmbzDa4NKf9iGwC2BEw",
+      "src": "https://authors.elsevier.com/sd/article/S0951-8320(26)00124-9",
+      "zh_title": "`"
+    },
+    {
+      "date": "2026-02",
+      "mp": "https://mp.weixin.qq.com/s/XvuzoLMvoC62ykMZ0zWgtQ",
+      "src": "https://www.sciencedirect.com/science/article/pii/S2212420926000361",
+      "zh_title": "`"
     }
   ]
 }
