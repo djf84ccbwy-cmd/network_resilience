@@ -1,17 +1,15 @@
 media:
-  input: assets
-  output: /assets
-  extensions: [jpg, jpeg, png, webp]
-  rename: false
-
+  - name: assets
+    input: assets
+    output: /assets
 content:
-  - name: members
-    label: 团队成员
+  - name: site-data
+    label: 网站数据
     type: file
     path: data.json
     fields:
       - name: members
-        label: 成员列表
+        label: 成员
         type: object
         list: true
         fields:
@@ -21,70 +19,51 @@ content:
             options:
               media: assets
           - name: sur
-            label: 姓氏（无照片时占位）
+            label: 英文名（用于文件名）
             type: string
-          - name: zh.name
+          - name: zh_name
             label: 中文姓名
             type: string
-            required: true
-          - name: zh.en
-            label: 英文名
+          - name: zh_role
+            label: 职务/身份（中文）
             type: string
-          - name: zh.role
-            label: 身份/角色（中文）
-            type: string
-          - name: en.name
+          - name: en_name
             label: 英文姓名
             type: string
-          - name: en.role
-            label: 角色（英文界面）
+          - name: en_role
+            label: 职务/身份（英文）
             type: string
-
-  - name: outputs
-    label: 研究成果
-    type: file
-    path: data.json
-    fields:
       - name: outputs
-        label: 成果列表
+        label: 成果
         type: object
         list: true
         fields:
           - name: date
-            label: 月份（如 2026-10）
+            label: 日期（如 2026-10）
             type: string
             required: true
           - name: mp
-            label: 公众号推文链接
+            label: 公众号文章链接
             type: string
           - name: src
-            label: 原文链接（可空）
+            label: 来源链接（如期刊链接）
             type: string
-          - name: zh.title
+          - name: zh_title
             label: 中文标题
             type: string
             required: true
-          - name: zh.enName
-            label: 英文原名
+          - name: zh_enName
+            label: 英文名
             type: string
-          - name: zh.venue
-            label: 中文期刊/出处
+          - name: zh_venue
+            label: 中文期刊/会议
             type: string
-          - name: en.title
+          - name: en_title
             label: 英文标题
             type: string
-          - name: en.venue
-            label: 英文期刊/出处
+          - name: en_venue
+            label: 英文期刊/会议
             type: string
-
-  - name: about
-    label: 团队简介
-    type: file
-    path: data.json
-    fields:
-      - name: about.zh
-        label: 中文简介
-        type: text
-      - name: about.en
-        label: 英文简介
-        type: text
+settings:
+  content:
+    merge: true
